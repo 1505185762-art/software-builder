@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人软件生成工作流"
+  short_description: "低额度规划、复用开源、交互样板、真实入口验收与持续维护"
+  default_prompt: "用 $software-builder 把我的软件想法做成可用、可维护的成品，优先复用并低成本实测。"
